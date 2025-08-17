@@ -155,7 +155,7 @@ body {
 .services {
   display: flex;
   justify-content: space-evenly;
-  background-color: #f8f9fa;
+  background-color: #fff;
   color: #222;
 }
 
@@ -171,30 +171,63 @@ body {
   background: #fff;
   border-radius: 50%;
   border: 5px solid #f8b400;
-  width: 180px;
-  height: 180px;
+  width: 190px;
+  height: 190px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  margin-top: 50px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
   transition: all 0.3s ease-in-out;
 }
 
 .service-card:hover {
-  transform: translateY(-8px);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
   color: #f8b400;
+  
 }
+.service-card img:hover{
+    color: #f8b400;
+    background-color: #f8b400;
+    
+  
+}
+.service-card h4{
+  font-family: Poppins,sans-serif;
+  font-size: 20px;
+  padding:  20px 0px 0px;
 
-.button {
+}
+.services-button {
   display: flex;
   justify-content: center;
   align-items: center;
-}
+  padding: 12px;
 
-.button:hover {
-  color: #f8b400;
+}
+.services-button button{
+  padding: 17px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-size: bold;
+  font-family: Poppins,sans-serif;
+  font-weight: 600;
+  border-radius: 8px;
+  width: 140px;
+  position: absolute;
+  left: 54.66%;
+  bottom: -22%;
+
+}
+.servicer{
+  background-color: #fff;
+  margin-top: 50px;
+}
+.services-button button:hover {
+  
+  background-color: #f8b400;
 }
 .portfolio span {
   color: black;
@@ -202,8 +235,210 @@ body {
 }
 
 .portfolio h1 {
+  text-align: center;
   color: #ffc107;
 }
 .port {
   background-color: #fff;
+  margin-top:130px;
 }
+
+
+.blog{
+  background-image: url(https://themewagon.github.io/Joyseno/images/blog-bg.png);
+  
+  margin: 0px 0px 410px;
+  padding: 90px 0px 0px;
+
+}
+
+
+.blog span {
+  color: white;
+  text-decoration: underline;
+}
+
+.blog h1 {
+  color: #ffc107;
+   text-align: center;
+}
+
+.blog p{
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  font-family: Poppins,sans-serif;
+}
+
+
+/* contact  */
+
+/* Container */
+.contact-container {
+  max-width: 600px;
+  margin: 80px auto;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.contact-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #333;
+  position: relative;
+}
+
+.contact-title .highlight {
+  color: #f7c600; /* Yellow for "My" */
+}
+
+.contact-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #333;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Inputs & Textarea */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #f7c600;
+  box-shadow: 0 0 6px rgba(247, 198, 0, 0.4);
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Button */
+.send-btn {
+  background: #f97316; /* Orange */
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.send-btn:hover {
+  background: #ea580c;
+  transform: translateY(-2px);
+}
+
+.hire{
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  height: 100px;
+
+}
+
+.hire button{
+  background: #f97316; /* Orange */
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+    margin-top: 19px;
+
+  transition: background 0.3s ease, transform 0.2s ease;
+
+}
+
+.hire{
+  background: whitesmoke;
+  width: 100%;
+}
+
+.hire h1{
+    margin-top: 19px;
+
+}
+
+.footer-tools {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.footer-tools ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* spacing between icons */
+}
+
+.footer-tools ul li a {
+  display: flex;
+  gap: 15px; /* spacing between icons inside <a> */
+  text-decoration: none;
+}
+
+.footer-tools ul li a i {
+  font-size: 18px;
+  color: #fff;
+  background-color: #333; /* circle background */
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.footer-tools ul li a i:hover {
+  background-color: white;
+  transform: scale(1.1);
+}
+
+/* Footer text */
+.footer-text {
+  text-align: center;
+  padding: 10px 0;
+  background-color: teal;
+}
+
+.footer-text .footer {
+  font-size: 14px;
+  color: #aaa;
+  margin: 0;
+}
+.footer-design{
+  padding: 12px;
+
+  background-color: teal;
+}
+
