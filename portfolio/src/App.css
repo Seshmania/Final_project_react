@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  color: #ffffffbd;
+}
+
+.Title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.menu {
+  display: flex;
+
+  gap: 20px;
+}
+
+.menu a {
+  color: #f8f9fa;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.1s ease;
+}
+
+.menu a:hover {
+  color: #ffc107;
+}
+
+.menu img {
+  width: 150px;
+  height: 150px;
+  background-color: #343a40;
+  border-radius: 50%;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.logo span {
+  color: #ffc107;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.front-section {
+  background-color: #222;
+  position: relative;
+  padding: 6rem 0 8rem;
+  color: white;
+  overflow: hidden;
+  margin-left: 10px;
+}
+
+.front-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  width: 20px; /* Width of the peak */
+  height: 10px; /* Height of the peak */
+  background-color: black;
+  clip-path: polygon(100% 100%, 50% 100%, 100% 0%); /* Triangle shape */
+}
+
+.front-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.front-text p {
+  font-size: 20px;
+  margin: 0.5rem 0;
+}
+
+.front-text h1 {
+  font-size: 2rem;
+  font-weight: 300;
+}
+
+.front-image img {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  width: 350px;
+  height: 350px;
+  background: transparent;
+}
+
+.play-btn {
+  background: #ffc107;
+  border: none;
+  color: black;
+  padding: 1rem;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  margin-top: 1rem;
+  cursor: pointer;
+  margin-top: 150px;
+}
+
+.social-icons {
+  color: #222;
+  list-style: none;
+  position: absolute;
+  right: 2rem;
+  padding: 0;
+  top: 15%;
+}
+
+.social-icons li {
+  margin: 1.1rem 0;
+}
+
+.social-icons a {
+  border: 1px solid #e4dcdc;
+  border-radius: 5px;
+  padding: 1.5px;
+  width: fit-content;
+
+  background-color: #e4dcdc;
+
+  color: black;
+  font-size: 1.2rem;
+}
+
+.social-icons a:hover {
+  background-color: #fff;
+}
+
+.footer {
+  text-align: center;
+  background-color: black;
+  color: white;
+  background: transparent;
+}
+
+.services {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #f8f9fa;
+  color: #222;
+}
+
+.services h1 {
+  color: #ffc107;
+}
+.services span {
+  color: black;
+  text-decoration: underline;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 50%;
+  border: 5px solid #f8b400;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  color: #f8b400;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button:hover {
+  color: #f8b400;
+}
+.portfolio span {
+  color: black;
+  text-decoration: underline;
+}
+
+.portfolio h1 {
+  color: #ffc107;
+}
+.port {
+  background-color: #fff;
+}
